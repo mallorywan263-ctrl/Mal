@@ -1,0 +1,143 @@
+body{
+  padding-bottom: 1000px;
+}
+.thumbnail {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  object-position: top;
+}
+.search-bar {
+  width: 500px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 15px;
+  padding-left: 15px;
+  border-radius: 30px;
+ border: none;
+  box-shadow: 0px 1px 5px rgb(0,0,0,0.25);
+
+}
+.thumbnail1 {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 100px;
+}
+
+.email {
+  margin-left: 10px;
+}
+.terms-and-conditions {
+  margin-left: 10px;
+}
+
+.search-bar1 {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  width: 370px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 3px;
+  box-shadow: 0 1px 6px rgb(0,0,0,0.3);
+}
+.agree-button {
+  background-color: rgb(12, 105, 180);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  margin-left: 10px;
+  width: 370px;
+  display: block;
+  margin-bottom: 25px;
+}
+
+.thumbnail2 {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+.info {
+  vertical-align: middle;
+  color: rgb(100,100,100);
+  margin-right: 90px;
+  margin-left: 10px;
+  border: none;
+}
+.tweet-button {
+  border: none;
+  background-color:rgb(0, 162, 255);
+  color: white;padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 16px;
+  padding-left: 16px;
+  border-radius: 15px;
+  vertical-align: middle;
+}
+.tweeter-container {
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+  border-radius: 3px;
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  width: 425px;
+  margin-bottom: 30px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 170px 170px 170px;
+  column-gap: 10px;
+}
+
+.facebook-container {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  padding-bottom: 6px;
+}
+.facebook-pic {
+  height: 170px;
+  width: 170px;
+  object-fit: cover;
+}
+.facebook-author {
+  font-weight: bold;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  margin-left: 6px;
+}
+p {
+  margin: 0px;
+}
+.page-container {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  align-items: center;
+  column-gap: 20px;
+  margin-bottom: 8px;
+}
+.page-profile {
+  width: 100%;
+  border-radius: 50%;
+  margin-left: 6px;
+  
+}
+.facebook-friends {
+  color: rgb(96,96,96);
+  margin-left: 5px;
+ 
+}
+.add-friend-button {
+  background-color: rgb(0, 110, 255);
+  color: white;
+  border: none;
+  border-radius: 2px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-right: 10px;
+  padding-left: 10px;
+  margin-left: 6px;
+}
